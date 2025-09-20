@@ -1,0 +1,24 @@
+#header1{
+    background-color: yellow;
+    text-align: center;
+    padding: 40px;
+
+}
+#header2{
+background-color: aqua;
+text-align: center;
+color: white;
+padding: 60px;
+}
+#header3{
+    background-color: rgb(44, 44, 44);
+
+}
+#header3 a{
+    text-decoration: none;
+    color: white;
+
+}
+#section1{
+    margin-left: 20px;
+}
